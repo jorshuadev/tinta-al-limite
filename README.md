@@ -2,7 +2,7 @@
   <img src="screenshots/portada.png" alt="Tinta al límite" width="420">
 </p>
 
-<h3 align="center">Mantén viva una pequeña imprenta de barrio en Panamá.</h3>
+<h3 align="center">Mantén viva una pequeña imprenta en Panamá.</h3>
 
 <p align="center">
   Atiende el mostrador, pelea con una impresora con mente propia y paga el préstamo en tres días.
@@ -16,16 +16,16 @@
 ---
 
 <p align="center">
+  <img src="screenshots/01_taller.png" width="400" alt="El taller con máquinas y clientes">
   <img src="screenshots/02_mostrador.png" width="400" alt="Atender clientes en el mostrador">
-  <img src="screenshots/03_impresora.png" width="400" alt="La impresora">
 </p>
 <p align="center">
-  <img src="screenshots/07_revisar_arte.png" width="400" alt="Revisar el arte antes de imprimir">
-  <img src="screenshots/06_guillotina.png" width="400" alt="Cortar en la guillotina">
+  <img src="screenshots/03_revisar_arte.png" width="400" alt="Revisar el arte antes de imprimir">
+  <img src="screenshots/04_celular.png" width="400" alt="El celular y sus apps">
 </p>
 <p align="center">
-  <img src="screenshots/05_celular.png" width="400" alt="El celular y sus apps">
-  <img src="screenshots/00_titulo.png" width="400" alt="Pantalla de título">
+  <img src="screenshots/05_mejoras.png" width="400" alt="Comprar máquinas y mejoras para el local">
+  <img src="screenshots/06_android.png" width="400" alt="Controles táctiles en Android">
 </p>
 
 ## De qué trata
@@ -37,13 +37,15 @@ Entran clientes pidiendo tarjetas, volantes, stickers y banners. Haz las pregunt
 - **Revisa el arte**: fotos pixeladas, sin sangrado, faltas de ortografía y teléfonos a medias, antes de que lleguen al papel.
 - **Arma el pliego, imprime, corta en la guillotina, cuenta y empaca**: cada trabajo es una tarea con las manos.
 - **Mantén viva la impresora**: papel, tóner, atascos, calor y un modo que cambia velocidad por calidad.
-- **Usa el celular y la PC**: apps de parodia para correo, chat, mapas, compras, banco, reseñas y bolsa de empleo.
+- **Usa el celular y la PC**: chatea con tus clientes (con stickers), pide material, manda envíos y viaja por la ciudad desde el celular; la PC tiene todo lo de oficina: diseño, cotizaciones, banco, reseñas y agenda.
 - **Contrata personal**: candidatos nuevos cada día, desde ayudantes baratos que se equivocan hasta profesionales raros.
+- **Haz crecer el local**: compra guillotina eléctrica, cortadora de vinil, impresora de gran formato, decoración y nuevas sedes.
+- **Tú decides el día**: cierra la tienda cuando quieras y, si no hay nada pendiente, adelanta el reloj.
 - **Lee tus reseñas**: los clientes te dicen qué haces bien y qué arreglar.
 
 Cada decisión cuesta algo: cobrar urgencia o cuidar la reputación, personal barato o menos errores, insumos exprés o efectivo.
 
-Se juega en **español** e **inglés** (botón ES/EN en la pantalla de título).
+Cada partida nueva empieza con un tutorial corto (se puede saltar). Se juega en **español** e **inglés** (botón ES/EN en la pantalla de título).
 
 ## Controles
 
@@ -65,9 +67,9 @@ Todas las versiones están en **[Releases](https://github.com/jorshuadev/tinta-a
 
 | Archivo | Plataforma |
 |---|---|
-| `TintaAlLimite-v1.1-Windows.zip` | Windows 64 bits. Descomprime y abre `TintaAlLimite.exe` (no necesita instalación). |
-| `TintaAlLimite-v1.1-Android.zip` | Android (APK). Descomprime e instala el `.apk`; puede pedir permitir *orígenes desconocidos*. |
-| `TintaAlLimite-v1.1-Web.zip` | Versión web (HTML5), para alojarla en tu propio servidor. |
+| `TintaAlLimite-v1.2-Windows.zip` | Windows 64 bits. Descomprime y abre `TintaAlLimite.exe` (no necesita instalación). |
+| `TintaAlLimite-v1.2-Android.zip` | Android (APK). Descomprime e instala el `.apk`; puede pedir permitir *orígenes desconocidos*. |
+| `TintaAlLimite-v1.2-Web.zip` | Versión web (HTML5), para alojarla en tu propio servidor. |
 
 Para jugar sin instalar nada, usa la versión del navegador en **[itch.io](https://jorshuadev.itch.io/tinta-al-limite)**.
 
@@ -81,7 +83,7 @@ Motor: **Godot 4.7**.
 
 - Diseño y dirección: **Jorshua Jiménez**
 - Motor: Godot Engine (licencia MIT)
-- Tipografía: Ark Pixel Font, de TakWolf (SIL Open Font License 1.1)
+- Tipografías: Fredoka, de The Fredoka Project Authors, y Ark Pixel Font, de TakWolf (ambas SIL Open Font License 1.1)
 
 ---
 
